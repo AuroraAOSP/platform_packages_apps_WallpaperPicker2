@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 AuroraAOSP
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="wallpaper_destination_title">设置壁纸用于</string>
+    <string name="wallpaper_destination_lock">锁屏</string>
+    <string name="wallpaper_destination_home">主屏幕</string>
+</resources>
